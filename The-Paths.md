@@ -9,3 +9,6 @@
 4th path: 
 
 5th path:
+
+
+![](https://github.com/martinacimitile/Car-Data-Mining/blob/master/Paths3.jpg)
