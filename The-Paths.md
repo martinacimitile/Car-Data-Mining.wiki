@@ -1,0 +1,11 @@
+5 different paths are considered:
+
+1st path: 
+
+2nd path:
+
+3th path:
+
+4th path: 
+
+5th path:
