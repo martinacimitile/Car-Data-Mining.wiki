@@ -12,3 +12,4 @@
 
 
 ![](https://github.com/martinacimitile/Car-Data-Mining/blob/master/Paths3.jpg)
+![](https://github.com/martinacimitile/Car-Data-Mining/blob/master/Paths.%20jpg)
